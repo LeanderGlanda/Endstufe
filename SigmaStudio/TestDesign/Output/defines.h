@@ -1,7 +1,7 @@
 /*
  * File:           defines.h
  *
- * Created:        Thursday, May 15, 2025 8:58:34 PM
+ * Created:        Wednesday, August 27, 2025 1:11:00 PM
  * Description:    TestDesigndspproj IC default download data definitions.
  *
  * This software is distributed in the hope that it will be useful,
@@ -19,8 +19,8 @@
 #ifndef __DEFINES_H__
 #define __DEFINES_H__
 
-#define BufferSize_IC_1     	2230
-#define NumTransactions_IC_1	76
+#define BufferSize_IC_1     	2334
+#define NumTransactions_IC_1	78
 
 #define BufferSize_IC_2     	96
 #define NumTransactions_IC_2	32
