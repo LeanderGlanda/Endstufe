@@ -1,7 +1,7 @@
 /*
  * File:           defines.h
  *
- * Created:        Wednesday, August 27, 2025 1:11:00 PM
+ * Created:        Sunday, June 21, 2026 11:10:22 PM
  * Description:    TestDesigndspproj IC default download data definitions.
  *
  * This software is distributed in the hope that it will be useful,
@@ -14,12 +14,12 @@
  * are intended for resale to audio product end users. This software
  * may not be distributed whole or in any part to third parties.
  *
- * Copyright ©2025 Analog Devices, Inc. All rights reserved.
+ * Copyright ©2026 Analog Devices, Inc. All rights reserved.
  */
 #ifndef __DEFINES_H__
 #define __DEFINES_H__
 
-#define BufferSize_IC_1     	2334
+#define BufferSize_IC_1     	2874
 #define NumTransactions_IC_1	78
 
 #define BufferSize_IC_2     	96

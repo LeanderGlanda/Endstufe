@@ -1,7 +1,7 @@
 /*
  * File:           D:\HardwareDev\Endstufe\SigmaStudio\TestDesign\Output\systemfiles_IC_2.h
  *
- * Created:        Wednesday, August 27, 2025 1:11:00 PM
+ * Created:        Sunday, June 21, 2026 11:10:22 PM
  * Description:    TestDesigndspproj:IC 2 program data.
  *
  * This software is distributed in the hope that it will be useful,
@@ -14,7 +14,7 @@
  * are intended for resale to audio product end users. This software
  * may not be distributed whole or in any part to third parties.
  *
- * Copyright ©2025 Analog Devices, Inc. All rights reserved.
+ * Copyright ©2026 Analog Devices, Inc. All rights reserved.
  */
 #ifndef __SYSTEMFILES_IC_2_H__
 #define __SYSTEMFILES_IC_2_H__

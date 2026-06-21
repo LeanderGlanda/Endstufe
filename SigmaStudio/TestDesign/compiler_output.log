@@ -1,25 +1,26 @@
 ADAU145X Assembler, Analog Devices Inc.
 Version: 4.7.0,1827  (built 4/5/2022)
 
-##### Compile Started: Wednesday, August 27, 2025 1:10:53 PM #####
+##### Compile Started: Sunday, June 21, 2026 11:09:15 PM #####
 ADAU145X Assembler, Analog Devices Inc.
 Version: 4.7.0,1827  (built 4/5/2022)
 
-##### Compile Started: Wednesday, August 27, 2025 1:10:53 PM #####
+##### Compile Started: Sunday, June 21, 2026 11:09:15 PM #####
 ##### Compile succeeded:  0 errors, 0 warnings #####
 
 ##### Summary #####
-DM0 RAM used:       00103    (of 40960)
-DM1 RAM used:       00086    (of 40960)
+DM0 RAM used:       00174    (of 40960)
+DM1 RAM used:       00088    (of 40960)
 PM  RAM used(Data): 00000    (of 24576)
-PM  RAM used(Inst): 00312    (of 24576) 254 instructions (32bit: 196  64bit: 58)
-Total PM used:      00312    (of 24576)
+PM  RAM used(Inst): 00372    (of 24576) 310 instructions (32bit: 248  64bit: 62)
+Total PM used:      00372    (of 24576)
 
 --------------------------------------------------------------------------------------
 STREAM                        Inst      Inst      DM0     DM1     PM
 Instance                      (cycles)  (size)    
 --------------------------------------------------------------------------------------
 STACK                          -         -        16      0       0       
+Compressor1                   56        60        71      2       0
 FRAMEWORK                     66        48        12      8       0
 Crossover2                    26        38        17      22      0
 Crossover1                    26        38        17      22      0
@@ -31,18 +32,18 @@ Nx1 Linear1                   6         7         2       0       0
 Single 3                      7         7         1       2       0
 S Splitter1                   6         6         1       1       0
 S Splitter2                   6         6         1       1       0
-Single 2                      5         5         1       1       0
 Single 1                      5         5         1       1       0
+Single 2                      5         5         1       1       0
 AsrcIn1                       5         5         0       4       0
 Input1                        4         4         0       2       0
-Output1                       2         2         0       0       0
 AsrcOut4                      2         2         0       0       0
-AsrcOut1                      2         2         0       0       0
 AsrcOut2                      2         2         0       0       0
+Output1                       2         2         0       0       0
 Output2                       2         2         0       0       0
+AsrcOut1                      2         2         0       0       0
 AsrcOut3                      2         2         0       0       0
 --------------------------------------------------------------------------------------
-Total                         233       262       99      82      0
+Total                         289       322       170     84      0
 --------------------------------------------------------------------------------------
-(% Fs=192.0kHz)               16%       2%        1%      1%      0%
+(% Fs=192.0kHz)               19%       2%        1%      1%      0%
 

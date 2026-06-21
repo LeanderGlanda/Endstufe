@@ -1,7 +1,7 @@
 /*
  * File:           D:\HardwareDev\Endstufe\SigmaStudio\TestDesign\Output\systemfiles_IC_1_REG.h
  *
- * Created:        Wednesday, August 27, 2025 1:11:00 PM
+ * Created:        Sunday, June 21, 2026 11:10:22 PM
  * Description:    TestDesigndspproj:IC 1 control register definitions.
  *
  * This software is distributed in the hope that it will be useful,
@@ -14,7 +14,7 @@
  * are intended for resale to audio product end users. This software
  * may not be distributed whole or in any part to third parties.
  *
- * Copyright ©2025 Analog Devices, Inc. All rights reserved.
+ * Copyright ©2026 Analog Devices, Inc. All rights reserved.
  */
 #ifndef __SYSTEMFILES_IC_1_REG_H__
 #define __SYSTEMFILES_IC_1_REG_H__
@@ -313,12 +313,12 @@
 /* SERIAL_BYTE_0_0  - Registers (IC 1) */
 #define REG_SERIAL_BYTE_0_0_IC_1_ADDR             0xF200
 #define REG_SERIAL_BYTE_0_0_IC_1_BYTE             2
-#define REG_SERIAL_BYTE_0_0_IC_1_VALUE            0x25
+#define REG_SERIAL_BYTE_0_0_IC_1_VALUE            0x5
 
 /* SERIAL_BYTE_0_1  - Registers (IC 1) */
 #define REG_SERIAL_BYTE_0_1_IC_1_ADDR             0xF201
 #define REG_SERIAL_BYTE_0_1_IC_1_BYTE             2
-#define REG_SERIAL_BYTE_0_1_IC_1_VALUE            0x0
+#define REG_SERIAL_BYTE_0_1_IC_1_VALUE            0x1
 
 /* SERIAL_BYTE_1_0  - Registers (IC 1) */
 #define REG_SERIAL_BYTE_1_0_IC_1_ADDR             0xF204
@@ -3515,7 +3515,7 @@
 /* SERIAL_BYTE_0_0 (IC 1) */
 #define R58_SERIAL_BYTE_0_0_TDM_MODE_IC_1         0x5    /* 101b	[2:0] */
 #define R58_SERIAL_BYTE_0_0_DATA_FMT_IC_1         0x0    /* 00b	[4:3] */
-#define R58_SERIAL_BYTE_0_0_WORD_LEN_IC_1         0x1    /* 01b	[6:5] */
+#define R58_SERIAL_BYTE_0_0_WORD_LEN_IC_1         0x0    /* 00b	[6:5] */
 #define R58_SERIAL_BYTE_0_0_BCLK_POL_IC_1         0x0    /* 0b	[7] */
 #define R58_SERIAL_BYTE_0_0_LRCLK_POL_IC_1        0x0    /* 0b	[8] */
 #define R58_SERIAL_BYTE_0_0_LRCLK_MODE_IC_1       0x0    /* 0b	[9] */
@@ -3539,7 +3539,7 @@
 #define R58_SERIAL_BYTE_0_0_LRCLK_SRC_IC_1_SHIFT  13
 
 /* SERIAL_BYTE_0_1 (IC 1) */
-#define R59_SERIAL_BYTE_0_1_FS_IC_1               0x0    /* 000b	[2:0] */
+#define R59_SERIAL_BYTE_0_1_FS_IC_1               0x1    /* 001b	[2:0] */
 #define R59_SERIAL_BYTE_0_1_CLK_DOMAIN_IC_1       0x0    /* 00b	[4:3] */
 #define R59_SERIAL_BYTE_0_1_TRISTATE_IC_1         0x0    /* 0b	[5] */
 #define R59_SERIAL_BYTE_0_1_FS_IC_1_MASK          0x7
